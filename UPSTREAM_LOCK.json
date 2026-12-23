@@ -1,0 +1,22 @@
+{
+  "anthropics-skills": {
+    "repo": "https://github.com/anthropics/skills",
+    "commit": "719bc4d770751e89b8937629f83a2f87bcdef070"
+  },
+  "master-cai": {
+    "repo": "https://github.com/Master-cai/Research-Paper-Writing-Skills",
+    "commit": "77e7c2c1ba06f7d71844873147665437a03aac1b"
+  },
+  "zlanqing": {
+    "repo": "https://github.com/zLanqing/codex-claude-academic-skills",
+    "commit": "7ed6377f0efb6a38951b48ef03b19d996e454b1f"
+  },
+  "academic-humanizer": {
+    "repo": "https://github.com/AIScientists-Dev/academic-humanizer",
+    "commit": "4055cde3ef36c60e2deffde5eb73a50bc0d27c64"
+  },
+  "imbad0202": {
+    "repo": "https://github.com/Imbad0202/academic-research-skills",
+    "commit": "8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb"
+  }
+}

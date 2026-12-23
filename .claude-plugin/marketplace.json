@@ -1,0 +1,29 @@
+{
+  "name": "cs-thesis-word-kit-marketplace",
+  "owner": {
+    "name": "FlyPeo",
+    "url": "https://github.com/FlyPeo"
+  },
+  "metadata": {
+    "description": "Unified Computer Science Master's Thesis (Word / .docx) Agent Plugin Marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cs-thesis-word-kit",
+      "description": "End-to-end CS Master's thesis workflow for Word (.docx): plotting, CS logic structure, Chinese academic prose, OOXML Track Changes, de-AI polishing, citation checking, and blind-review simulation.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/thesis-orchestrator",
+        "./skills/docx",
+        "./skills/pptx",
+        "./skills/cs-paper-writing",
+        "./skills/cn-academic-writing",
+        "./skills/scientific-plotting",
+        "./skills/academic-humanizer",
+        "./skills/academic-paper-reviewer"
+      ]
+    }
+  ]
+}

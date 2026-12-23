@@ -1,0 +1,42 @@
+{
+  "name": "cs-thesis-word-kit",
+  "version": "1.0.0",
+  "description": "Unified multi-agent plugin for Computer Science Master's thesis writing, plotting, Word Track Changes editing, de-AI polishing, citation auditing, and blind peer review.",
+  "author": {
+    "name": "FlyPeo",
+    "url": "https://github.com/FlyPeo"
+  },
+  "homepage": "https://github.com/FlyPeo/cs-thesis-word-kit",
+  "repository": "https://github.com/FlyPeo/cs-thesis-word-kit",
+  "keywords": [
+    "computer-science",
+    "master-thesis",
+    "word",
+    "docx",
+    "academic-writing",
+    "chinese",
+    "peer-review",
+    "humanizer"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CS Thesis Word Kit",
+    "shortDescription": "计算机硕士 Word 毕业论文全流程插件",
+    "longDescription": "Bundles official Anthropic DOCX/PPTX skills, Peng Sida CS/CV/ML paper-writing methodology, Chinese academic writing and scientific plotting, academic humanizer, and multi-perspective blind review + citation auditing behind a single non-overlapping orchestrator.",
+    "developerName": "FlyPeo",
+    "category": "Productivity",
+    "capabilities": [
+      "Word (.docx) OOXML & Track Changes editing",
+      "CS/ML/CV paper structure & Chinese thesis prose",
+      "Publication-grade Matplotlib figures & PPTX vector diagrams",
+      "Academic de-AI polishing preserving equations & citations",
+      "Multi-perspective blind review & citation verification"
+    ],
+    "websiteURL": "https://github.com/FlyPeo/cs-thesis-word-kit",
+    "defaultPrompt": [
+      "按硕士论文全流程帮我检查并修订这一章 Word 文稿（用修订模式留痕，不改公式与实测数据）。",
+      "把这一章的实验 CSV 数据画成 300 DPI 期刊级对比图，并核对正文表格口径一致性。",
+      "对这版论文初稿做一次学术去 AI 味润色，然后以盲审专家视角给出高压修改意见。"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cs-thesis-word-kit",
+  "author": {
+    "name": "FlyPeo",
+    "url": "https://github.com/FlyPeo"
+  },
+  "homepage": "https://github.com/FlyPeo/cs-thesis-word-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FlyPeo/cs-thesis-word-kit"
+  }
+}

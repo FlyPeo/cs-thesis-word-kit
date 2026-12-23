@@ -1,0 +1,32 @@
+{
+  "name": "cs-thesis-word-kit",
+  "version": "1.0.0",
+  "description": "Unified multi-agent plugin for writing, illustrating, polishing, de-AI editing, and blind-reviewing Computer Science Master's theses in Microsoft Word (.docx). Bundles 5 high-star upstream skill suites with a non-overlapping thesis orchestrator.",
+  "author": {
+    "name": "FlyPeo",
+    "url": "https://github.com/FlyPeo"
+  },
+  "homepage": "https://github.com/FlyPeo/cs-thesis-word-kit",
+  "repository": "https://github.com/FlyPeo/cs-thesis-word-kit",
+  "skills": [
+    "./skills/thesis-orchestrator",
+    "./skills/docx",
+    "./skills/pptx",
+    "./skills/cs-paper-writing",
+    "./skills/cn-academic-writing",
+    "./skills/scientific-plotting",
+    "./skills/academic-humanizer",
+    "./skills/academic-paper-reviewer"
+  ],
+  "keywords": [
+    "computer-science",
+    "thesis",
+    "word",
+    "docx",
+    "academic-writing",
+    "chinese-thesis",
+    "humanizer",
+    "peer-review",
+    "matplotlib"
+  ]
+}
